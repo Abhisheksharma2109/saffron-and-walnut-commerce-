@@ -1,0 +1,22 @@
+{
+  "name": "@saffron-walnut/medusa",
+  "private": true,
+  "scripts": {
+    "dev": "medusa develop",
+    "build": "medusa build",
+    "start": "medusa start",
+    "seed": "medusa exec ./src/scripts/seed.ts"
+  },
+  "dependencies": {
+    "@medusajs/framework": "^2.8.5",
+    "@medusajs/medusa": "^2.8.5",
+    "razorpay": "^2.9.6"
+  },
+  "devDependencies": {
+    "@medusajs/cli": "^2.8.5",
+    "@types/node": "^22.15.3",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.8.3"
+  }
+}

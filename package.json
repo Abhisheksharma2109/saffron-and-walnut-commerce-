@@ -1,0 +1,16 @@
+{
+  "name": "saffron-and-walnut-commerce",
+  "private": true,
+  "workspaces": [
+    "apps/storefront",
+    "apps/medusa",
+    "apps/studio"
+  ],
+  "scripts": {
+    "dev": "npm --workspace apps/storefront run dev",
+    "build": "npm --workspace apps/storefront run build",
+    "start": "npm --workspace apps/storefront run start",
+    "dev:medusa": "npm --workspace apps/medusa run dev",
+    "dev:studio": "npm --workspace apps/studio run dev"
+  }
+}
